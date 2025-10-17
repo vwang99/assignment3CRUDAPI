@@ -25,7 +25,7 @@ Simple CRUD API for Dog Objects with JPA (Hibernate)
 
 ## Notes
 
-Link to demo: C:\Users\victo\OneDrive - UNCG\csc340
+Link to demo: https://youtu.be/yr6qW-Z3ViM
 
 ## API Endpoints
 Base URL: `http://localhost:8080/dogs`
