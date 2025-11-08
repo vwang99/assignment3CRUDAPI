@@ -3,20 +3,31 @@
 <head>
   <meta charset="UTF-8">
   <title>Create Dog</title>
-  <script defer src="app.js"></script>
   <link rel="stylesheet" href="style.css">
+  <script defer src="app.js"></script>
 </head>
 <body>
-  <h1>Create New Dog</h1>
-  <form id="create-form">
-    <label>Name: <input type="text" name="name" required></label><br>
-    <label>Description: <input type="text" name="description" required></label><br>
-    <label>Breed: <input type="text" name="breed" required></label><br>
-    <label>Age: <input type="number" name="age" step="0.1" required></label><br>
-    <label>Active Date: <input type="date" name="activeDate" required></label><br>
-    <button type="submit">Create</button>
-  </form>
-  <br>
-  <a href="index.html">Back to List</a>
+  <div class="container">
+    <h1>Create New Dog</h1>
+    <form id="create-form">
+      <label>Name:</label>
+      <input type="text" name="name" required>
+
+      <label>Description:</label>
+      <input type="text" name="description" required>
+
+      <label>Breed:</label>
+      <input type="text" name="breed" required>
+
+      <label>Age:</label>
+      <input type="number" name="age" step="0.1" required>
+
+      <label>Active Date:</label>
+      <input type="date" name="activeDate" required>
+
+      <button type="submit">Create</button>
+    </form>
+    <a href="index.html">Back to List</a>
+  </div>
 </body>
 </html>
